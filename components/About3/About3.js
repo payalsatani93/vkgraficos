@@ -22,7 +22,7 @@ const About3 = (props) => {
                             <div className="left-content">
                                 <i className="ti-arrow-top-right"></i>
                                 <p>Make your business
-                                    prosper with our great
+                                    prosper with our  great
                                     team of experts. We’ll
                                     make your.</p>
                                 <h3>1.8<span>x</span></h3>
